@@ -1,1 +1,0 @@
-![INSILICO logo](https://drive.google.com/open?id=0BzQdRTx49xrZSGo5WEJ0QjkzOHM/view)
